@@ -6,5 +6,12 @@
 > Fabián Orozco
 
 ### Pros y contras de Kraken
+|  Pros | Contras |
+|---|---|
+| *  | *   |  
+
 
 ### Pros y contras de Playwright
+|  Pros | Contras |
+|---|---|
+| *  | *   |  
