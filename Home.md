@@ -13,7 +13,9 @@
 ### Pros y contras de ResembleJS
 |  Pros | Contras |
 |--------------------------------------------------|--------------------------------------------------------------------------|
-| * | *    |  
+| * Permite conocer la diferencia entre dos imágenes mediante un script | * Solo permite automatizar Chrome como navegador  | 
+| * Permite evaluar la diferencia de imágenes a medida que se toman pantallazos en los tests | * Alto consumo de recursos computacionales  |
+| * Documentación clara y concisa, que facilita la implementación y uso | * Fuerte dependencia de otras librerías  | 
 
 
 ### Pros y contras de Kraken
