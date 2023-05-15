@@ -12,7 +12,7 @@ ___
 - [VRT01 - Pantalla del change language difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/1)
 - [VRT02 - Pantalla de crear post difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/2)
 - [VRT03 - La pantalla de crear tag difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/3)
-
+- [VRT04 - Direfencias en la pantalla de listar posts entre las versiones v3.x y v5.x de Ghost](https://github.com/DevForozco/PruebasE2E/issues/5)
 - [VRT05 - La pantalla de listar tag difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/4)
 
 ### Pros y contras de BackstopJS
