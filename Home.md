@@ -7,6 +7,9 @@
 ___
 ## Semana 6
 
+### Video conclusiones semana 6
+- [Video](https://vimeo.com/826769100?share=copy)
+
 ### Incidencias reportadas
 
 - [VRT01 - Pantalla del change language difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/1)
