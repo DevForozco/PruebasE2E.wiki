@@ -4,6 +4,9 @@
 > Nicolás Rey <br>
 > Fabián Orozco
 
+___
+## Semana 6
+
 ### Pros y contras de BackstopJS
 |  Pros | Contras |
 |--------------------------------------------------|--------------------------------------------------------------------------|
@@ -22,6 +25,8 @@
 | * Brinda versatilidad para incorporar en cualquier herramienta de automatización |    |
 | * Permite customizar los reportes acorde a las necesidades de la empresa con mayor facilidad |     | 
 
+___
+## Semana 5
 
 ### Pros y contras de Kraken
 |  Pros | Contras |
