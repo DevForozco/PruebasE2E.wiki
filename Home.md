@@ -2,10 +2,18 @@
 ## Integrantes
 > Ricardo Vivas <br>
 > Nicolás Rey <br>
-> Fabián Orozco
+> Fabian Orozco <br>
 
 ___
 ## Semana 6
+
+### Incidencias reportadas
+
+- [VRT01 - Pantalla del change language difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/1)
+- [VRT02 - Pantalla de crear post difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/2)
+- [VRT03 - La pantalla de crear tag difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/3)
+
+- [VRT05 - La pantalla de listar tag difiere en las versiones v3.x y v5.x de ghost](https://github.com/DevForozco/PruebasE2E/issues/4)
 
 ### Pros y contras de BackstopJS
 |  Pros | Contras |
