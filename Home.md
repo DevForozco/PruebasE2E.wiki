@@ -4,6 +4,16 @@
 > Nicolás Rey <br>
 > Fabian Orozco <br>
 
+## Semana 7
+Descripción de las estrategias usadas:
+
+Se editaron los tests que se tenían con Kraken para que en vez de escribir los datos de entrada directamente en los tests, estos fueran inyectados de una manera más automatizada e incluso aleatoria. Para esto, se emplearon tres estragegias de entrada de datos para realizar 90 tests:
+* Estrategia 'A priori': En el respositorio se incluyó un archivo con extensión `.json` que sirve como banco de datos y que contiene varios objetos, cada uno con, entre otros, nombre, correo, número, ubicación, lenguaje, etc. 
+Con este banco de datos, en el archivo de `step.js`, se modificaron algunos "When" para que los datos de entrada que se usaran fueran traídos directamente del banco de datos estático, por lo que es igualmente predecible qué datos se pondrían en cada ejecución de los tests.
+* Estrategia 'pseudo alteatoria - dinámica': Para esta estrategia se creó una función que inyecta los datos de entrada en los tests, también trayendo los datos del banco de datos, pero en este caso de manera aleatoria, por lo que no se podría predecir con certeza el dato que se inyectaría en cada ejecución de un test, sino que eso se degine únicamente en el momento en que es llamada la función durante la ejecución del test. Esto da pie para probar escenarios con más dinamismo y mayor aletoriedad de datos.
+* Estrategia de 'escenario aleatorio':En esta estrategia se tomó el dinamismo y aletoriedad de la función explicada en el punto anterior, pero en este caso par inyectar datos de cualquier tipo en cualquier campo, por lo que no se tiene un oráculo o aserción como tal, sino que se los resultados son completamente aleatorios y dependen del dato de entrada que ocurra en el momento de ejecutar los tests. Esta estrategia sirve para probar posibles escenarios de datos inválidos, de los que no se tiene conocimiento o no se espera una respuesta concreta.
+
+En conclusión, usando alguna o todas las estretagias mencionadas, se puede automatizar aún más los tests y tener más o menos control sobre los datos de entrada para así probar escenarios predecibles e impredecibles que pueden suceder teniendo en cuenta que un usuario final de la aplicación podría llegar a ingresar datos inválidos o inesperados en ciertos campos, por lo que estos tests pueden ayudar a encontrar esos escenarios y mejorar la cobertura y manejo de errores en general.
 ___
 ## Semana 6
 
