@@ -111,6 +111,7 @@
 | 87 | (i) pool de datos a-priori                     | Kraken - Mockaroo | Cuando supera los limites               | list pages               | Crear una página con título muy largo, datos a priori y no listarla         |
 | 88 | (i) pool de datos a-priori                     | Kraken - Mockaroo | Cuando hay datos invalidos              | list pages               | Crear una página con título caracteres esp y listarla                       |
 | 89 | (iii) escenario aleatorio                      | Kraken - Mockaroo | Otro                                    | edit staff               | Editar el nombre de un staff de forma aleatoria y dinámica                  |
+| 90 | (iii) escenario aleatorio                      | Kraken - Mockaroo | Otro                                    | edit staff               | Editar la bio del staff con una longitud                  |
 
 ### Descripción de las estrategias usadas:
 
