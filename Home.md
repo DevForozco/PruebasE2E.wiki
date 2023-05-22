@@ -17,7 +17,7 @@
 - [INC Data Pool 07 - Se permiten datos nulos al editar publicación](https://github.com/DevForozco/PruebasE2E/issues/12)
 - [INC Data pool 08 - Se permiten edicion de páginas con información nula](https://github.com/DevForozco/PruebasE2E/issues/13)
 - [INC Data pool 09 - No se realiza la publicación de una página agendada](https://github.com/DevForozco/PruebasE2E/issues/14)
-
+- [INC Data pool 10 - Nuevo internal tag no aparece en sección de internal tags](https://github.com/DevForozco/PruebasE2E/issues/15)
 ### Distribucion de las estrategias
 
 | ID | Estrategia                                     | Herramienta       | Multiplicador                           | Escenario                | Descripcion                                                                 |
