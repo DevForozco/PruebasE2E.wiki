@@ -4,6 +4,9 @@
 > Nicolás Rey <br>
 > Fabian Orozco <br>
 
+## Semana 8
+[Estrategia de pruebas final](https://uniandes-my.sharepoint.com/:w:/g/personal/n_reyd_uniandes_edu_co/EedlZLQCMJdIrwZBS_WkGsgBIJVGA7Qglupy62yWrwwpEQ?e=fuMTNf)
+
 ## Semana 7
 
 ### Incidencias reportadas
