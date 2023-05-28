@@ -9,6 +9,7 @@
 - [Estrategia de pruebas final](https://uniandes-my.sharepoint.com/:w:/g/personal/n_reyd_uniandes_edu_co/EedlZLQCMJdIrwZBS_WkGsgBIJVGA7Qglupy62yWrwwpEQ?e=fuMTNf)
 
 - [Retrospectiva](Retrospectiva)
+- [Pros y contras herramientas](pros-contras)
 
 ## Semana 7
 
